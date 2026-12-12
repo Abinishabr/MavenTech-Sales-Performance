@@ -203,7 +203,7 @@ MavenTech-Sales-Performance/
 │   └── sales_analysis.sql
 │
 ├── Excel/
-│   └── MavenTech_Sales_Dashboard.xlsx
+│   └── MavenTech_Sales_Analytics.xlsx
 │
 ├── Screenshots/
 │   └── dashboard.png
