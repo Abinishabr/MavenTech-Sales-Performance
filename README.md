@@ -224,4 +224,5 @@ The project demonstrates practical experience in data quality auditing, data cle
 **Project Category:** Sales Operations & Execution Analytics
 
 **Tools:** PostgreSQL | pgAdmin | Microsoft Excel 2019 | Power Pivot | GitHub
+
 **Author:** Abinisha BR
